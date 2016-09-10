@@ -22,4 +22,4 @@
 * Perguntas e Respostas sobre este projeto
 
 ### Outras línguas
-(Ingês)[https://github.com/emprestes/chessgame/wiki]
+[Ingês](https://github.com/emprestes/chessgame/wiki)
