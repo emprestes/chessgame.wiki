@@ -1,13 +1,4 @@
-# # # # # # Model Page
-
+# Model Page
 ***
-
-***
-
-***
-
-***
-
-***
-### ### ### ### ### ### Contents
-1. 1. 1. 1. 1. 1. 1. 1. Using Chess Game Model on this project
+### Contents
+1. Using Chess Game Model on this project
