@@ -2,7 +2,7 @@
 
 We'll see:
 
-* Using Chess Game Model on this project
+* [Using Chess Game Model on this project](https://github.com/emprestes/chessgame/wiki/Model)
 * Learning and using Domain Driven Design on this project
 * Learning and using Object Oriented Programming on this project
 * Learning and using Java Technologies on this project
