@@ -19,3 +19,8 @@
     1. (Structure) Class diagram
  1. Learn more about
     1. Chess game
+
+***
+Using Chess Game Model on this project
+
+[[https://github.com/emprestes/wiki/blob/master/chessgame/images/modelPage1.png|alt=chess]]
