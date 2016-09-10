@@ -2,13 +2,14 @@
 
 We'll see:
 
+* [Learning and using Java Technologies on this project](https://github.com/emprestes/chessgame/wiki/Java)
 * [Using Chess Game Model on this project](https://github.com/emprestes/chessgame/wiki/Model)
 * [Learning and using Domain Driven Design on this project](https://github.com/emprestes/chessgame/wiki/DDD)
 * [Learning and using Object Oriented Programming on this project](https://github.com/emprestes/chessgame/wiki/OOP)
-* [Learning and using Java Technologies on this project](https://github.com/emprestes/chessgame/wiki/Java)
+* [IDEs on this project](https://github.com/emprestes/chessgame/wiki/IDEs)
+* [Apache Maven on this project](https://github.com/emprestes/chessgame/wiki/Maven)
 * [Work TODO on this project](https://github.com/emprestes/chessgame/wiki/TODO)
-* [Working with Apache Maven on this project](https://github.com/emprestes/chessgame/wiki/Maven)
-* [Working with Eclipse Platform (Pulse) on this project](https://github.com/emprestes/chessgame/wiki/IDEs)
+
 
 ### Other languages
 * [Portuguese brazilian](https://github.com/emprestes/chessgame/wiki/%5Bpt_BR%5D-Home)
