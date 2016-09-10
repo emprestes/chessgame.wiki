@@ -10,3 +10,6 @@ We'll see:
 * Working with Apache Maven 2.x on this project
 * Working with Subversion on this project
 * Working with Eclipse Platform (Pulse) on this project
+
+### Other languages
+* [Portuguese brazilian](https://github.com/emprestes/chessgame/wiki/%5Bpt_BR%5D-Home)
