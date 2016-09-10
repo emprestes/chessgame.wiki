@@ -23,4 +23,4 @@
 ***
 Using Chess Game Model on this project
 
-[[https://github.com/emprestes/wiki/blob/master/chessgame/images/modelPage1.png|alt=chess]]
+[[https://github.com/emprestes/wiki/blob/master/chessgame/images/chessgame-logo.png|alt=chessgame-logo]]
