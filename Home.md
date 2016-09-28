@@ -1,5 +1,6 @@
-### Chess Game Project for Java beginners Wiki
+![Chess Game Project](https://github.com/emprestes/wiki/blob/master/chessgame/images/chessgame-logo.png?raw=true)
 
+### Chess Game Project for Java beginners Wiki
 We'll see:
 
 * [Learning and using Java Technologies on this project](https://github.com/emprestes/chessgame/wiki/Java)
