@@ -1,0 +1,53 @@
+<center>
+'''Home '''
+<> [[[01][MODEL]|[MODEL]
+<> [[[02][DDD]|[DDD]
+<> [[[03][OOSD]|[OOSD]
+<> [[[04][JAVA]|[JAVA]
+<> [[[05][TODO]|[TODO]
+<> [[[0A][MVN]|[MVN]
+<> [[[0B][SCM]|[SCM]
+<> [[[0C][IDE]|[IDE]
+<> [[[0D][DOCS&QA]|[DOCS&QA]
+</center>
+----
+__TOC__
+----
+= Chess Game Project for Java beginners Wiki =
+
+<center>[[image: java-logo.png]]<br /><em><strong>Welcome to a new world!</strong></em></center>
+
+== Welcome to OOP/Java Project ==
+'''TODO:''' Soon,  more informations. I'm writing... ;)
+
+
+== Development environment ==
+'''TODO:''' Soon,  more informations. I'm writing... ;)
+
+
+== With this project ==
+We'll see:
+    * [[[01][MODEL]|''Using Chess Game Model on this project''
+    * [[[02][DDD]|''Learning and using Domain Driven Design on this project''
+    * [[[03][OOSD]|''Learning and using Object Oriented Programming on this project''
+    * [[[04][JAVA]|''Learning and using Java Technologies on this project''
+    * [[[05][TODO]|''Work TODO on this project''
+    * [[[0A][MVN]|''Working with Apache Maven 2.x on this project''
+    * [[[0B][SCM]|''Working with Subversion on this project''
+    * [[[0C][IDE]|''Working with Eclipse Platform (Pulse) on this project''
+<br />
+When you have questions see [[[0D][DOCS&QA]|Documentation, Questions and Answers about this project<br />
+
+----
+<center>
+'''Home '''
+<> [[[01][MODEL]|[MODEL]
+<> [[[02][DDD]|[DDD]
+<> [[[03][OOSD]|[OOSD]
+<> [[[04][JAVA]|[JAVA]
+<> [[[05][TODO]|[TODO]
+<> [[[0A][MVN]|[MVN]
+<> [[[0B][SCM]|[SCM]
+<> [[[0C][IDE]|[IDE]
+<> [[[0D][DOCS&QA]|[DOCS&QA]
+</center>
