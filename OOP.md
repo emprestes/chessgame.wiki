@@ -1,1 +1,0 @@
-### Learning and using Object Oriented Programming on this project
