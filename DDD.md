@@ -1,1 +1,0 @@
-### Learning and using Domain Driven Design on this project
