@@ -6,7 +6,7 @@
 
 ## Domain model
 
-We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of the project. 
+We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of the project. The purpose is to understand concepts and rules of the game and to develop your own game with technologies that you like.
 
 ![Chessgame project](https://github.com/emprestes/wiki/blob/master/chessgame/images/chessboard-safari.png)
 
