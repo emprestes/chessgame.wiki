@@ -1,4 +1,4 @@
-(HOME)->{<a href="#domain-model">Domain Model</a>, <a href="#portifolio">Protifolio</a>}
+(HOME)->{<a href="#domain-model">Domain Model</a>, <a href="#portifolio">Protifolio</a>, <a href="#how-to-begin">How to begin?</a>}
 
 ---
 
