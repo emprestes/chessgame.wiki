@@ -1,1 +1,1 @@
-[Home] [[Links](https://github.com/emprestes/chessgame/wiki/Links)]
+[[Home](https://github.com/emprestes/chessgame/wiki)] [[Links](https://github.com/emprestes/chessgame/wiki/Links)]
