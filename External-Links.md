@@ -1,0 +1,1 @@
+[[AI] G. Playing with CPU](http://www.chilton-computing.org.uk/acl/literature/books/gamesplaying/overview.htm)
