@@ -20,7 +20,7 @@ We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of
     * [[code](https://github.com/emprestes/chessgame/tree/app-java-fx)][[issue](https://github.com/emprestes/chessgame/issues/13)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BAPP%5D-JavaFX)][CHESS][APP] Desktop Application (JavaFX)
 
   * Modules
-    * [[code](https://github.com/emprestes/chessgame/tree/core-java)][[issue](https://github.com/emprestes/chessgame/issues/39)][CHESS][JAR] Core module
+    * [[code](https://github.com/emprestes/chessgame/tree/core-java)][[issue](https://github.com/emprestes/chessgame/issues/39)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BJAR%5D-Core-Java)][CHESS][JAR] Core module
 
 2. **JavaScript**
   * Aplications
