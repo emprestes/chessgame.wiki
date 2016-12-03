@@ -4,6 +4,12 @@
 
 ***Welcome to the real world.*** This project exists since **May 2009**. The purpose is challenging you to create and learn, to test and understand, to improve and document a project with many applications and modules, which are developed with any kind of technology and programming language. We are using _object-oriented programming_ and _functional programming_.
 
+## Domain model
+
+We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of the project. 
+
+![Chessgame project](https://github.com/emprestes/wiki/blob/master/chessgame/images/chessboard-safari.png)
+
 ## Portifolio
 
 ***Until now,*** we have the following applications and modules available:
@@ -24,4 +30,3 @@
     * [[code](https://github.com/emprestes/chessgame/tree/core-js)][[issue](https://github.com/emprestes/chessgame/issues/39)][CHESS][JS] Core Module
 
 # How to begin?
-
