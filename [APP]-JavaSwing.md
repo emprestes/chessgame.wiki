@@ -1,1 +1,1 @@
-## [CHESS][APP] Desktop Application (JavaSwing)
+## A Desktop Application using JavaSwing
