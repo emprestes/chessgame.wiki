@@ -1,4 +1,4 @@
-[<a href="#portifolio">Protifolio</a>][Java][JavaScript]
+[<a href="#domain_model">Domain Model</a>][<a href="#portifolio">Protifolio</a>]
 
 ![Chessgame project](https://github.com/emprestes/wiki/blob/master/chessgame/images/wiki-welcome.png)
 
