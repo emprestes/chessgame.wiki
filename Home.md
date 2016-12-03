@@ -17,8 +17,7 @@ We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of
 
 ***Until now,*** we have the following applications and modules available:
 
-<span id="Java" />
-1. **Java**
+1. [[project](https://github.com/emprestes/chessgame/projects/1)] **Java**
   * Applications
     * [[code](https://github.com/emprestes/chessgame/tree/app-java-swing)][[issue](https://github.com/emprestes/chessgame/issues/13)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BAPP%5D-JavaSwing)][CHESS][APP] Desktop Application (JavaSwing)
     * [[code](https://github.com/emprestes/chessgame/tree/app-java-fx)][[issue](https://github.com/emprestes/chessgame/issues/13)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BAPP%5D-JavaFX)][CHESS][APP] Desktop Application (JavaFX)
@@ -28,8 +27,7 @@ We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of
     * [[code](https://github.com/emprestes/chessgame/tree/core-java)][[issue](https://github.com/emprestes/chessgame/issues/39)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BJAR%5D-Core-Java)][CHESS][JAR] Core module
     * [code][issue][wiki]***[CHESS][JAR] The next can be yours...***
 
-<span id="JavaScript" />
-2. **JavaScript**
+2. [[project](https://github.com/emprestes/chessgame/projects/3)] **JavaScript**
   * Applications
     * [[code](https://github.com/emprestes/chessgame/tree/app-js-angular)][[issue](https://github.com/emprestes/chessgame/issues/13)][wiki][CHESS][JS] Web Application (Angular.JS)
     * [code][issue][wiki]***[CHESS][JS] The next can be yours...***
