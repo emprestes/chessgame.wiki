@@ -19,8 +19,8 @@ We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of
 
 1. [[project](https://github.com/emprestes/chessgame/projects/1)] **Java**
   * Applications
-    * [[code](https://github.com/emprestes/chessgame/tree/app-java-swing)][[issue](https://github.com/emprestes/chessgame/issues/13)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BAPP%5D-JavaSwing)][CHESS][APP] Desktop Application (JavaSwing)
-    * [[code](https://github.com/emprestes/chessgame/tree/app-java-fx)][[issue](https://github.com/emprestes/chessgame/issues/13)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BAPP%5D-JavaFX)][CHESS][APP] Desktop Application (JavaFX)
+    * [[code](https://github.com/emprestes/chessgame/tree/app-java-swing)][[issue](https://github.com/emprestes/chessgame/issues/46)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BAPP%5D-JavaSwing)][CHESS][APP] Desktop Application (JavaSwing)
+    * [[code](https://github.com/emprestes/chessgame/tree/app-java-fx)][[issue](https://github.com/emprestes/chessgame/issues/45)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BAPP%5D-JavaFX)][CHESS][APP] Desktop Application (JavaFX)
     * [code][issue][wiki]***[CHESS][APP] The next can be yours...***
 
   * Modules
