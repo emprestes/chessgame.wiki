@@ -36,4 +36,8 @@ We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of
     * [[code](https://github.com/emprestes/chessgame/tree/core-js)][[issue](https://github.com/emprestes/chessgame/issues/39)][wiki][CHESS][JS] Core Module
     * [code][issue][wiki]***[CHESS][JS] The next can be yours...***
 
-# How to begin?
+3. [project] ***The next can be yours...***
+
+## How to begin?
+
+...
