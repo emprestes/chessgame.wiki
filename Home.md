@@ -4,7 +4,7 @@
 
 ***Welcome to the real world.*** This project exists since **May 2009**. The purpose is challenging you to create and learn, to test and understand, to improve and document a project with many applications and modules, which are developed with any kind of technology and programming language. We are using _object-oriented programming_ and _functional programming_.
 
-**Portifolio:** [[Java](# Portifolio)][[Javascript](# Portifolio)]
+**Portifolio:** [[Java](#Java)][[Javascript](#JavaScript)]
 
 ## Domain model
 
@@ -16,6 +16,7 @@ We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of
 
 ***Until now,*** we have the following applications and modules available:
 
+<a href="#Java" />
 1. **Java**
   * Applications
     * [[code](https://github.com/emprestes/chessgame/tree/app-java-swing)][[issue](https://github.com/emprestes/chessgame/issues/13)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BAPP%5D-JavaSwing)][CHESS][APP] Desktop Application (JavaSwing)
@@ -26,6 +27,7 @@ We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of
     * [[code](https://github.com/emprestes/chessgame/tree/core-java)][[issue](https://github.com/emprestes/chessgame/issues/39)][[wiki](https://github.com/emprestes/chessgame/wiki/%5BJAR%5D-Core-Java)][CHESS][JAR] Core module
     * [code][issue][wiki]***[CHESS][JAR] The next can be yours...***
 
+<a href="#JavaScript" />
 2. **JavaScript**
   * Applications
     * [[code](https://github.com/emprestes/chessgame/tree/app-js-angular)][[issue](https://github.com/emprestes/chessgame/issues/13)][CHESS][JS] Web Application (Angular.JS)
