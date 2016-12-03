@@ -1,4 +1,4 @@
-(HOME)->{<a href="#domain-model">Domain Model</a>, <a href="#portifolio">Protifolio</a>, <a href="#how-to-begin">How to begin?</a>}
+(HOME)->{<a href="#domain-model">Domain Model</a>, <a href="#portifolio">Protifolio</a>, <a href="#how-to-contribute">How to contribute?</a>}
 
 ---
 
@@ -38,6 +38,6 @@ We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of
 
 3. [project] ***The next can be yours...***
 
-## How to begin?
+## How to contribute?
 
 ...
