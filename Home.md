@@ -8,7 +8,7 @@
 
 ***Until now,*** we have the following applications and modules available:
 
-1. Java
+1. **Java**
   * Applications
     * [[code](https://github.com/emprestes/chessgame/tree/app-java-swing)][[issue](https://github.com/emprestes/chessgame/issues/13)][CHESS][APP] Desktop Application (JavaSwing)
     * [[code](https://github.com/emprestes/chessgame/tree/app-java-fx)][[issue](https://github.com/emprestes/chessgame/issues/13)][CHESS][APP] Desktop Application (JavaFX)
@@ -16,7 +16,7 @@
   * Modules
     * [[code](https://github.com/emprestes/chessgame/tree/core-java)][[issue](https://github.com/emprestes/chessgame/issues/39)][CHESS][JAR] Core module
 
-2. JavaScript
+2. **JavaScript**
   * Aplications
     * [[code](https://github.com/emprestes/chessgame/tree/app-js-angular)][[issue](https://github.com/emprestes/chessgame/issues/13)][CHESS][JS] Web Application (Angular.JS)
 
@@ -24,3 +24,4 @@
     * [[code](https://github.com/emprestes/chessgame/tree/core-js)][[issue](https://github.com/emprestes/chessgame/issues/39)][CHESS][JS] Core Module
 
 # How to begin?
+
