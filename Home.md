@@ -31,11 +31,11 @@ We choose [chess game](https://en.wikipedia.org/wiki/Chess) as a domain model of
 <span id="JavaScript" />
 2. **JavaScript**
   * Applications
-    * [[code](https://github.com/emprestes/chessgame/tree/app-js-angular)][[issue](https://github.com/emprestes/chessgame/issues/13)][CHESS][JS] Web Application (Angular.JS)
+    * [[code](https://github.com/emprestes/chessgame/tree/app-js-angular)][[issue](https://github.com/emprestes/chessgame/issues/13)][wiki][CHESS][JS] Web Application (Angular.JS)
     * [code][issue][wiki]***[CHESS][JS] The next can be yours...***
 
   * Modules
-    * [[code](https://github.com/emprestes/chessgame/tree/core-js)][[issue](https://github.com/emprestes/chessgame/issues/39)][CHESS][JS] Core Module
+    * [[code](https://github.com/emprestes/chessgame/tree/core-js)][[issue](https://github.com/emprestes/chessgame/issues/39)][wiki][CHESS][JS] Core Module
     * [code][issue][wiki]***[CHESS][JS] The next can be yours...***
 
 # How to begin?
