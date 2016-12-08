@@ -1,4 +1,4 @@
-Here we have external links below that can be useful to you when you are working on this project.
+The following external links will be useful to you when you have work to do on this project.
 
 * [[MODEL] Chess (Wikipedia)](https://en.wikipedia.org/wiki/Chess)
 * [[MODEL] Chess (Wikia)](http://chess.wikia.com/wiki/Chess)
