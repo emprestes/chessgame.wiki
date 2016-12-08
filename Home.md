@@ -40,4 +40,4 @@ We choose <a href="https://en.wikipedia.org/wiki/Chess" target="_blank">chess ga
 
 ## How to contribute
 
-...
+![Chessgame project](https://github.com/emprestes/wiki/blob/master/chessgame/images/wiki-contribute.png)
