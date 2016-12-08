@@ -1,3 +1,5 @@
+Here we have external links that can be useful to you when you are working on this project.
+
 * [[MODEL] Chess (Wikipedia)](https://en.wikipedia.org/wiki/Chess)
 * [[MODEL] Chess (Wikia)](http://chess.wikia.com/wiki/Chess)
 * [[AI] Playing with CPU](http://www.chilton-computing.org.uk/acl/literature/books/gamesplaying/overview.htm)
