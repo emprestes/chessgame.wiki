@@ -13,6 +13,7 @@ We choose <a href="https://en.wikipedia.org/wiki/Chess" target="_blank">chess ga
 ![Chessgame project](https://github.com/emprestes/wiki/blob/master/chessgame/images/chessboard-safari.png)
 
 <span id="Portifolio" />
+
 ## Portifolio
 
 ***Until now,*** we have the following applications and modules available:
