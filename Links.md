@@ -52,3 +52,6 @@ The following external links will be useful to you when you have work to do on t
 ### [Spring Data JPA and Database Relationships](https://dzone.com/articles/spring-data-jpa-and-database?edition=531294&utm_source=Weekly%20Digest&utm_medium=email&utm_campaign=Weekly%20Digest%202019-10-30)
 
 ### [Spring Security Chapter 01](https://dzone.com/articles/spring-security-chapter-1?edition=583305&utm_source=Daily%20Digest&utm_medium=email&utm_campaign=Daily%20Digest%202020-03-15)
+
+### [How to enable the HTTPS into Spring Boot App](https://dzone.com/articles/how-to-enable-the-https-into-spring-boot-applicati?edition=586298&utm_source=Weekly%20Digest&utm_medium=email&utm_campaign=Weekly%20Digest%202020-03-18)
+
